@@ -66,6 +66,28 @@ StudySwap uses PostgreSQL through Supabase, with seven interconnected applicatio
 
 The relational database supports course management, academic resource sharing, point-based access control, resource requests, transaction tracking, and content moderation.
 
+
+## Security & Access Control
+
+- Supabase Authentication with UW–Madison email restriction.
+- Server-side authentication and resource authorization.
+- Row-Level Security (RLS) enabled across all seven application tables.
+- Private PDF storage with time-limited signed URLs.
+- Environment-based management of API keys and credentials.
+- Atomic point deductions and duplicate-unlock prevention using PostgreSQL.
+
+### Post-Project Security Hardening
+
+During a post-deployment security review, I identified that the `unlock_resource` PostgreSQL RPC function allowed execution by anonymous and authenticated database roles.
+
+To strengthen access control, I:
+
+- Revoked RPC execution privileges from `PUBLIC`, `anon`, and `authenticated`.
+- Restricted RPC execution to `service_role`.
+- Updated the SQL setup script to preserve the corrected permissions.
+- Verified that resource unlocking, point deductions, and library access continued to function correctly.
+- Enabled GitHub Secret Scanning for both repositories and confirmed zero reported alerts at the time of review.
+
 ### Entity Relationship Diagram
 
 ```mermaid
