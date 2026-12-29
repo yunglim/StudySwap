@@ -5,6 +5,10 @@
 
 [Live Website](https://studyswap-frontend.onrender.com) | [Frontend Repository](https://github.com/KCU-Group-2/Front-End) | [Backend Repository](https://github.com/KCU-Group-2/Back-End)
 
+<p align="center">
+  <img src="screenshots/homepage.webp" width="100%" alt="StudySwap Homepage">
+</p>
+
 ## Project Overview
 
 StudySwap is an academic resource-sharing platform designed for UW–Madison students. Students can upload, discover, request, and unlock course-specific study materials through a point-based exchange system. The platform also provides PDF-based AI assistance and a content moderation workflow.
@@ -76,6 +80,52 @@ Based on feedback received during our midterm presentation, we developed a moder
 - Flagged resources enter administrative review, restricting new unlocks.
 - Approved reports trigger resource removal, point refunds, and reversal of uploader rewards.
 - Repeated confirmed violations or false reports result in functional restrictions.
+
+## Application Screenshots
+
+### Course Discovery
+
+Search for courses by code or title and browse course-specific academic resources.
+
+| Course Search | Course Resources |
+|:---:|:---:|
+| ![Course Search](screenshots/course-search.webp) | ![Course Resources](screenshots/course-resources.webp) |
+
+### PDF Preview & Access Control
+
+Preview a resource before spending 10 points to unlock the full PDF.
+
+| Before Unlock | After Unlock |
+|:---:|:---:|
+| ![PDF Preview](screenshots/pdf-preview.webp) | ![Unlocked PDF](screenshots/pdf-unlocked.webp) |
+
+### Resource Sharing & Requests
+
+Upload materials anonymously or fulfill resource requests to earn additional points.
+
+| Anonymous Upload | Resource Request Board |
+|:---:|:---:|
+| ![Resource Upload](screenshots/resource-upload.webp) | ![Resource Requests](screenshots/resource-requests.webp) |
+
+### My Library
+
+Access previously uploaded and unlocked resources through a centralized personal library.
+
+![My Library](screenshots/my-library.webp)
+
+### PDF-Based AI Chatbot
+
+Ask document-specific questions, extract key information, and generate summaries directly from unlocked PDF resources using the OpenAI API.
+
+![AI Chatbot](screenshots/ai-chatbot.webp)
+
+### Reporting & Administrative Moderation
+
+Submit reports on inappropriate resources and review flagged content through an administrative interface with automated point refund and recovery workflows.
+
+| Resource Reporting | Admin Review |
+|:---:|:---:|
+| ![Report and Refund](screenshots/report-refund.webp) | ![Admin Review](screenshots/admin-review.webp) |
 
 ## Project Outcome
 
